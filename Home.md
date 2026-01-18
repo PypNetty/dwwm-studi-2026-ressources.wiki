@@ -67,7 +67,7 @@ Bienvenue sur le wiki des ressources pour la formation Développeur Web et Web M
 
 ## 🔗 Liens utiles
 
-- 💬 Discord : [Rejoindre le serveur](lien-discord)
+- 💬 Discord : [Rejoindre le serveur](https://discord.gg/H5YZbkZ464)
 - 📖 Cahier des charges : Projet "Vite & Gourmand"
 - 🎓 Plateforme Studi
 
