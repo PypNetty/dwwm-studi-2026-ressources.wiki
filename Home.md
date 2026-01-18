@@ -1,6 +1,8 @@
 # 📚 Ressources DWWM - Studi 2026
 
-Bienvenue sur le wiki des ressources DWWM.
+Bienvenue sur le wiki des ressources pour la formation Développeur Web et Web Mobile.
+
+---
 
 ## 🎯 Navigation par catégorie
 
@@ -16,57 +18,61 @@ Bienvenue sur le wiki des ressources DWWM.
 - [MySQL](BDD-MySQL)
 - [MongoDB Atlas](BDD-MongoDB)
 
-### 🟡 Outils
+### 🟡 Outils de développement
 - [VSCode : Extensions & Config](Outils-VSCode)
 - [Git & GitHub](Outils-Git)
-- [Postman / Thunder Client](Outils-Postman)
+- [Postman / Thunder Client](Outils-API)
 
 ### 🔐 Sécurité & Conformité
-- [Sécurité Web (XSS, CSRF, SQL Injection)](Securite-Web)
+- [Sécurité Web (XSS, CSRF, Injections)](Securite-Web)
 - [RGPD pour les développeurs](Securite-RGPD)
 - [Authentification JWT](Securite-JWT)
 
-### 🚀 Déploiement
+### 🚀 Déploiement & Production
+- [Variables d'environnement (.env)](Deploiement-Env)
 - [Déployer sur Fly.io](Deploiement-Flyio)
 - [Déployer sur Vercel](Deploiement-Vercel)
-- [Variables d'environnement](Deploiement-Env)
 
 ### 📊 Gestion de projet
-- [Méthodologie Agile](Gestion-Agile)
+- [Méthodologie Agile pour l'ECF](Gestion-Agile)
 - [Outils (Trello, Jira, Notion)](Gestion-Outils)
 - [Diagrammes UML](Gestion-UML)
 
-### 📺 Archives & FAQ
+### 📺 Archives & Aide
 - [Archives Lives](Archives-Lives)
 - [FAQ & Solutions courantes](FAQ)
 
 ---
 
-## 🚀 Démarrage rapide par profil
+## 🚀 Parcours recommandés
 
-**Je débute :**
+### Je débute complètement
 1. [Git & GitHub](Outils-Git)
-2. [Backend PHP](Backend-PHP) OU [Backend Node](Backend-Node)
+2. [Backend PHP](Backend-PHP) **OU** [Backend Node](Backend-Node)
 3. [BDD MySQL](BDD-MySQL)
 4. [Frontend React](Frontend-React)
 
-**Je prépare l'ECF :**
-1. Ma stack backend + frontend + BDD
+### Je prépare l'ECF
+1. Ma stack : Backend + Frontend + BDD
 2. [Sécurité Web](Securite-Web)
 3. [RGPD](Securite-RGPD)
 4. [Déploiement](Deploiement-Flyio)
 
-**Je révise avant l'oral :**
+### Je révise avant l'oral
 1. [Archives Lives](Archives-Lives) de ma stack
-2. [Sécurité complète](Securite-Web)
+2. Sécurité complète
 3. [Gestion de projet](Gestion-Agile)
 
 ---
 
-## 🔗 Liens externes
+## 🔗 Liens utiles
 
-- 💬 Discord : [Rejoindre](lien-discord)
-- 📖 Cahier des charges ECF
+- 💬 Discord : [Rejoindre le serveur](lien-discord)
+- 📖 Cahier des charges : Projet "Vite & Gourmand"
 - 🎓 Plateforme Studi
+
+## 🤝 Contribuer
+
+Erreur trouvée ? Suggestion ? Contactez **@PypNetty** sur Discord.
 
 📅 Dernière mise à jour : Janvier 2026
